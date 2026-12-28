@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\src\Audio\DspSettings.cs" Link="Audio\DspSettings.cs" />
+    <Compile Include="..\..\src\Audio\DspUtils.cs" Link="Audio\DspUtils.cs" />
+    <Compile Include="..\..\src\Audio\BiquadFilter.cs" Link="Audio\BiquadFilter.cs" />
+    <Compile Include="..\..\src\Audio\Effects\*.cs" Link="Audio\Effects\%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\Audio\DspChain.cs" Link="Audio\DspChain.cs" />
+    <Compile Include="..\..\src\Audio\FloatRingBuffer.cs" Link="Audio\FloatRingBuffer.cs" />
+    <Compile Include="..\..\src\Audio\LinearResampler.cs" Link="Audio\LinearResampler.cs" />
+    <Compile Include="..\..\src\Audio\Presets.cs" Link="Audio\Presets.cs" />
+  </ItemGroup>
+</Project>

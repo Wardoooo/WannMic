@@ -1,0 +1,9 @@
+bin/
+obj/
+out/
+out-release/
+.vs/
+*.user
+*.suo
+*.log
+TestResults/
