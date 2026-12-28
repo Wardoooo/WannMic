@@ -520,7 +520,8 @@ int main(int argc, char** argv) {
     std::cout << "WannMic Live (" << sampleRate << " Hz, " << channels << "ch, " << opt.latencyMs << " ms)\n"
               << "  Mic : " << WideToUtf8(inName) << "\n"
               << "  Out : " << WideToUtf8(outName) << "\n"
-              << "Controls: [m] mute  [+/-] gain (" << gainDb << " dB)  [q / Ctrl+C] quit\n";
+              << "Controls: [m] mute  [+/-] gain (" << gainDb << " dB)  [q / Ctrl+C] quit\n"
+              << std::flush;
 
     HANDLE waitHandles[2] = {captureEvent, renderEvent};
 
