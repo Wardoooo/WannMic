@@ -2,6 +2,10 @@
 
 Minimal pure C++20 Windows terminal tool to hear yourself in real time (microphone → headphones/speakers) using native WASAPI. No UI, no third-party libraries, no fluff.
 
+Good for white/brown noise when studying especially if you have a nice mic and nice keyboard.
+ASMR helps you focus better, at least, for me. 
+This script helps me review and code while suppressing my ADHD.
+
 ## Build
 
 **MinGW-w64 (`g++`):**
