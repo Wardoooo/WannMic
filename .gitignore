@@ -1,9 +1,8 @@
+*.exe
+*.obj
+*.pdb
+*.ilk
+build/
 bin/
 obj/
-out/
-out-release/
 .vs/
-*.user
-*.suo
-*.log
-TestResults/
